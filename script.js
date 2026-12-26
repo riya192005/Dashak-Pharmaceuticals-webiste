@@ -122,7 +122,6 @@ $('#year').textContent = new Date().getFullYear();
 catalog();
 updateHeader();
 
-// Scroll choreography adapted from the supplied Kage page.
 const REDUCE = matchMedia('(prefers-reduced-motion: reduce)');
 const vpH = () => innerHeight;
 const cvs = (w,h) => Object.assign(document.createElement('canvas'),{width:w,height:h});
@@ -170,12 +169,11 @@ function wireReveals() {
 }
 function wireHeroExit() {
   const hero = $('#hero'); if (!hero) return;
-  /* at = where in the exit it starts, span = how long it takes to go */
   const seq = [
     { el: $('.intro'),      at: .00, span: .26, blur: 10 },
     { el: $('.hero-cue'),  at: .10, span: .30, shift: true },
     ...Array.from($$('.chip')).map((el, i) => ({ el: el, at: .20 + i * .10, span: .30, shift: true })),
-    { el: $('.chapters'),  at: .60, span: .30 },  /* shifting it carries the chips twice */
+    { el: $('.chapters'),  at: .60, span: .30 },
 
   ].filter(o => o.el);
   let on = false;
@@ -191,9 +189,6 @@ function wireHeroExit() {
     }
     on = true;
     seq.forEach(o => {
-      /* these carry the reveal's own .9s opacity transition, which would
-         animate every value written here — the fade would then trail the
-         scroll by most of a second and stop reading as scroll-driven */
       o.el.style.transition = 'none';
       const a = 1 - smooth(o.at, o.at + o.span, t);
       o.el.style.opacity = a.toFixed(3);

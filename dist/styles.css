@@ -55,7 +55,6 @@ nav a:is(:hover,[aria-current]){color:white}
 .hamburger,.mobile{display:none}
 .rail{position:fixed;top:0;left:0;width:100%;height:2px;background:#98e3ff;transform-origin:left;z-index:11}
 
-/* The landscape, title and transparent 3D stage share the camera's viewport. */
 #world,#world>div:not(.fallback),#gl{position:absolute;inset:0;pointer-events:none}
 #world{position:fixed;overflow:hidden;z-index:-1;--enter:0}
 #vista{
@@ -69,7 +68,6 @@ nav a:is(:hover,[aria-current]){color:white}
   background:linear-gradient(#00102aa6,transparent 22%),linear-gradient(90deg,#00133138,transparent 25% 75%,#00133147);
 }
 @media(max-aspect-ratio: 6/5){
-  /* Use the central water reflection at full height and retain round glass at the edges. */
   #vista{background-size:185% 100%}
   #vista::before{
     content:"";position:absolute;left:0;right:0;top:49%;

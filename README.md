@@ -95,6 +95,6 @@ There is no automated test suite. Before publishing, check the release preview o
 
 - Three.js r160 is distributed under the [MIT License](THREE-LICENSE.txt).
 - [Public Sans](OFL.txt) and [Cormorant](Cormorant-OFL.txt) are distributed under the SIL Open Font License 1.1.
-- The source comments in `script.js` and `valley.js` credit Kage for the adapted scroll and camera behaviour.
+- The scroll and camera behaviour in `script.js` and `valley.js` was adapted from Kage.
 
 The repository does not include a separate licence for the site's own code, branding, copy, or product images.

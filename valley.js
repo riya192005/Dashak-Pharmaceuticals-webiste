@@ -1,6 +1,5 @@
 import * as THREE from './three.module.min.js';
 
-// Kage's chapter tracking, camera splines and damping, recomposed for Dashak.
 const canvas = document.querySelector('#gl');
 const control = document.querySelector('#motion');
 const vista = document.querySelector('#vista');
@@ -14,7 +13,6 @@ const smooth = (e0, e1, x) => { const t = sat((x - e0) / (e1 - e0)); return t * 
 const easeOut= t => 1 - Math.pow(1 - t, 3);
 const easeIO = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 const TAU    = Math.PI * 2;
-/* frame-rate independent damping */
 const damp   = (cur, to, rate, dt) => lerp(cur, to, 1 - Math.exp(-rate * dt));
 
 function mulberry32(a) {
@@ -54,7 +52,6 @@ function applyCamera() {
   camera.lookAt(_t);
   if (Math.abs(camera.fov - fov) > 1e-4) { camera.fov = fov; camera.updateProjectionMatrix(); }
 }
-/* ============================================== 9 · scroll ↔ chapters */
 const SECS = [].slice.call(document.querySelectorAll('[data-cam]'));
 let anchors = [], maxScroll = 1;
 function measure() {
@@ -87,8 +84,6 @@ const shellVertex = `
     v = -mv.xyz;
     gl_Position = projectionMatrix*mv;
   }`;
-// Analytic studio lights on the curved shells. Surface and print share UVs
-// so the logo follows the cap through the entire opening motion.
 const shellFragment = `
   varying vec3 n,v,p;
   uniform sampler2D stamp;
@@ -156,7 +151,6 @@ function shell(radius,length,glass) {
   return group;
 }
 
-// A seeded three-dimensional packing leaves a little headspace at the join.
 const pellets=[];
 const palette=[0xfafcff,0xabcfff,0x4ecbff,0x1373e6,0xfafcff,0xf3f6ff,0xffd696];
 function createPellets(){
@@ -221,10 +215,7 @@ function alignPellets(open,helix,time){
   beads.instanceMatrix.needsUpdate=true;
 }
 
-// Luminous pollen through the depth of the scene and a localised caustic
-// on the surface. Both passes are transparent outside their light footprints.
 const time={value:0}, hover={value:0}, strength={value:1};
-// Release short-lived sparks along the pointer path in clip space.
 const trailCount=55, sparks=new Float32Array(trailCount*3);
 let cursor=0;
 function release(x,y){
