@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashak Pharmaceuticals | Products and enquiries</title>
+  <meta name="description" content="Browse Dashak Pharmaceuticals tablets and capsules, see the packaging and contact our team in Chandigarh.">
+  <meta name="theme-color" content="#051632">
+  <link rel="preload" as="image" href="assets/molecular-tide.png">
+  <link rel="preload" as="font" href="cormorant.woff2" type="font/woff2" crossorigin>
+  <link rel="modulepreload" href="three.module.min.js">
+  <link rel="stylesheet" href="font.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+  <script type="module" src="valley.js"></script>
+</head>
+<body id="top">
+  <a href="#products" class="skip" data-hi="उत्पादों पर जाएँ">Skip to products</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="assets/logo.webp" width="226" height="60" alt="Dashak Pharmaceuticals"></a>
+      <nav id="menu" aria-label="Main">
+        <a href="#top" aria-current="location" data-hi="होम">Home</a>
+        <a href="#about" data-hi="हमारे बारे में">About us</a>
+        <a href="#products" data-hi="उत्पाद">Products</a>
+        <a href="#quality" data-hi="सवाल-जवाब">FAQs</a>
+        <a href="#contact" class="mobile" data-hi="संपर्क करें">Contact us</a>
+      </nav>
+      <div class="actions">
+        <button id="motion" aria-label="Pause animation" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6v12M16 6v12"/></svg></button>
+        <button class="lang" aria-label="हिन्दी में देखें"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span>हिन्दी</span></button>
+        <a href="#contact" class="contact-link" data-hi="संपर्क करें">Contact us</a>
+        <button class="hamburger" aria-controls="menu" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <div id="world" aria-hidden="true">
+    <div id="vista"></div>
+    <div class="halo"></div>
+    <div class="landing-type">
+      <span class="kicker">Pharmaceuticals</span>
+      <div class="letters"><span style="--i:0">D</span><span style="--i:1">A</span><span style="--i:2">S</span><span style="--i:3">H</span><span style="--i:4">A</span><span style="--i:5">K</span></div>
+    </div>
+    <div class="fallback"><span></span></div>
+    <canvas id="gl"></canvas>
+    <div id="shade"></div><div id="grain"></div>
+  </div>
+  <div class="rail" aria-hidden="true"></div>
+  <main>
+    <section class="hero" id="hero" data-cam="0">
+      <h1 class="sr">Dashak Pharmaceuticals</h1>
+      <div class="intro">
+        <p><span data-hi="हर दिन की">Everyday care,</span><br><em data-hi="देखभाल।">within reach.</em></p>
+        <a class="cta" href="#products"><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(42 12 12)"><rect x="6.5" y="1.5" width="11" height="21" rx="5.5"/><path d="M7 12h10"/></g></svg><span data-hi="उत्पाद देखें">Explore products</span></a>
+      </div>
+      <a class="hero-cue" href="#about"><span data-hi="आगे बढ़ें">Scroll to explore</span><i></i></a>
+      <div class="chapters">
+        <a href="#about" class="chip" aria-label="About Dashak">01</a>
+        <a href="#products" class="chip" aria-label="Products">02</a>
+        <a href="#quality" class="chip" aria-label="FAQs">03</a>
+        <a href="#contact" class="chip" aria-label="Contact">04</a>
+      </div>
+    </section>
+    <section data-cam="1" id="about" class="scene" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="story" data-rv>
+          <span class="overline" data-hi="दशक फ़ार्मास्यूटिकल्स">Dashak Pharmaceuticals</span>
+          <h2 id="story-title" data-hi="हमारी कहानी">Our story</h2>
+          <p data-hi="सितंबर 2018 में चंडीगढ़ से दशक फ़ार्मास्यूटिकल्स की शुरुआत हुई। आज हमारे उत्पादों में हृदय रोग और मधुमेह की दवाओं के साथ विटामिन और आयरन के सप्लीमेंट भी शामिल हैं। रायपुर कलां में हमारी टीम परिवारों को पैक पहचानने और यह पता लगाने में मदद करती है कि दवा उनके इलाके में कहाँ मिल सकती है।">Dashak Pharmaceuticals began in Chandigarh in September 2018. Today, our range includes medicines for heart health and diabetes, as well as vitamin and iron supplements. Our team in Raipur Kalan helps families identify a pack and check where it’s available.</p>
+          <p data-hi="कई बार दवा दोबारा खरीदते समय हाथ में सिर्फ़ पिछली स्ट्रिप होती है। डैशबीटा 50 और डैशबीटा एएम 50 जैसे मिलते-जुलते नामों में दो अक्षरों का फ़र्क भी मायने रखता है। इसीलिए हमारी सूची में हर दवा के पूरे नाम और उसके घटकों के साथ पैक की तस्वीर भी दी गई है।">When you go back to the pharmacy for a refill, you may have just one strip of tablets to go by. With names as similar as Dashbeta 50 and Dashbeta AM 50, two letters matter. That’s why we show each pack alongside its full name and ingredients.</p>
+          <div class="vision">
+            <h3 data-hi="हमारा सपना">Our vision</h3>
+            <p data-hi="हम चाहते हैं कि हर परिवार को घर के पास ही किफ़ायती दाम पर अच्छी गुणवत्ता वाली दवाएँ मिलें और उनके बारे में अपनी भाषा में साफ़ जानकारी भी मिले।">We want every family to find quality medicines close to home, at a price they can afford, with clear information in a language they understand.</p>
+          </div>
+          <a href="#contact" class="plain" data-hi="हमसे संपर्क करें">Talk to our team</a>
+        </div>
+      </div>
+    </section>
+    <section data-cam="2" id="products">
+      <div class="wrap collection" data-rv>
+        <div class="catalog-head">
+        <h2 data-hi="हमारे उत्पाद">Our products</h2>
+        <div class="filters" role="group" aria-label="Product type">
+          <button data-filter="all" aria-pressed="true" data-hi="सभी">All</button>
+          <button data-filter="tablet" aria-pressed="false" data-hi="टैबलेट">Tablets</button>
+          <button data-filter="capsule" aria-pressed="false" data-hi="कैप्सूल">Capsules</button>
+        </div>
+      </div>
+      <div class="catalog">
+        <div class="viewer">
+          <button class="zoom" aria-haspopup="dialog"><img alt="" loading="lazy"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg></button>
+          <p class="summary"></p>
+        </div>
+        <div id="list"></div>
+      </div>
+      </div>
+    </section>
+    <section data-cam="3" class="scene" id="quality" aria-labelledby="questions">
+      <div class="wrap">
+        <div class="story" data-rv>
+          <h2 id="questions" data-hi="अक्सर पूछे जाने वाले सवाल">Frequently asked questions</h2>
+          <div class="faq">
+            <details>
+              <summary data-hi="मेरे आस-पास दशक की दवा कहाँ मिलेगी?">Where can I find a Dashak medicine near me?</summary>
+              <p data-hi="अपने नज़दीकी फ़ार्मासिस्ट से दवा का नाम बताकर पूछें। उपलब्धता के बारे में जानने के लिए हमें दवा का पूरा नाम, उसकी स्ट्रेंथ और अपने इलाके का पिन कोड भेजें।">Ask your local pharmacist for the medicine by name. To check availability with Dashak, send us the full product name, strength and your PIN code.</p>
+              <a class="plain" href="https://wa.me/917007272078" target="_blank" rel="noopener noreferrer" data-hi="व्हाट्सऐप पर पूछें">Message us on WhatsApp</a>
+            </details>
+            <details>
+              <summary data-hi="यहाँ कौन से उत्पाद देख सकते हैं?">Which products can I browse here?</summary>
+              <p data-hi="इस सूची में दशक की चुनिंदा टैबलेट और कैप्सूल हैं। अपनी पसंद की श्रेणी चुनें और पैक देखने के लिए उत्पाद के नाम पर टैप करें।">You can browse selected Dashak tablets and capsules. Filter by type, then select a product to see its pack.</p>
+              <a class="plain" href="#products" data-hi="उत्पाद देखें">Browse products</a>
+            </details>
+            <details>
+              <summary data-hi="दवा में कौन से घटक हैं, यह कैसे पता करें?">How can I check the ingredients in a medicine?</summary>
+              <p data-hi="दवा के मुख्य घटक देखने के लिए उसका नाम चुनें। पैक की तस्वीर पढ़ने के लिए “ज़ूम करें” चुनें। सभी घटकों की जानकारी के लिए अपने पैक का लेबल देखें या फ़ार्मासिस्ट से पूछें।">Select a product to see its active ingredients. Choose Zoom in to read the pack photo. For the full composition, check the label on your own pack or ask your pharmacist.</p>
+            </details>
+            <details>
+              <summary data-hi="अगर मेरी दवा सूची में नहीं है तो क्या करूँ?">What if my medicine isn’t listed?</summary>
+              <p data-hi="वेबसाइट पर हमारे कुछ ही उत्पाद दिखाए गए हैं। डिब्बे या स्ट्रिप पर लिखा पूरा नाम हमें ईमेल करें। नाम के बाद के अक्षर और अंक भी लिखें।">We show only part of our range online. Email us the name as it appears on the carton or strip, including any letters and numbers after the name.</p>
+              <a class="plain" href="mailto:info@dashakpharma.com?subject=Product%20enquiry" data-hi="उत्पाद के बारे में पूछें">Ask about a product</a>
+            </details>
+            <details>
+              <summary data-hi="पैक असली है या नहीं, इसकी जाँच कैसे कराऊँ?">How can I check whether a pack is genuine?</summary>
+              <p data-hi="सिर्फ़ तस्वीर मिलाने से पैक के असली होने की पुष्टि नहीं होती। जाँच के लिए पैक की साफ़ तस्वीरें, बैच नंबर, एक्सपायरी की तारीख और खरीद की जगह हमें भेजें।">A matching photo alone can’t confirm authenticity. Email us clear photos of the pack along with its batch number and expiry date. Tell us where you bought it.</p>
+              <a class="plain" href="mailto:info@dashakpharma.com?subject=Pack%20authenticity%20enquiry" data-hi="पैक के बारे में पूछें">Ask about a pack</a>
+            </details>
+            <details>
+              <summary data-hi="पैक या लेबल में खराबी की सूचना कैसे दूँ?">How do I report a damaged pack or label?</summary>
+              <p data-hi="उत्पाद का नाम, बैच नंबर और समस्या का संक्षिप्त विवरण हमें ईमेल करें। हो सके तो ऐसी तस्वीर भेजें जिसमें नुकसान या छपाई की गलती साफ़ दिखे।">Email us the product name, batch number and a short description of the problem. If possible, attach a photo that shows the damage or printing error.</p>
+              <a class="plain" href="mailto:info@dashakpharma.com?subject=Product%20quality%20enquiry" data-hi="गुणवत्ता की समस्या बताएँ">Report a quality concern</a>
+            </details>
+            <details>
+              <summary data-hi="दवा लेने के बारे में किससे सलाह लूँ?">Who can advise me about taking a medicine?</summary>
+              <p data-hi="खुराक, दुष्प्रभाव या एक साथ कई दवाएँ लेने के बारे में अपने डॉक्टर या फ़ार्मासिस्ट से पूछें। इस सूची में केवल उत्पादों की जानकारी दी गई है।">Ask your doctor or pharmacist about dosage, side effects or taking medicines together. The catalogue provides product information only.</p>
+            </details>
+            <details>
+              <summary data-hi="दशक के उत्पादों के वितरण के बारे में कैसे पूछूँ?">How can I enquire about distributing Dashak products?</summary>
+              <p data-hi="अपने क्षेत्र में वितरण के अवसरों के बारे में जानने के लिए हमें अपने व्यवसाय का नाम, संपर्क नंबर और उन शहरों या ज़िलों के नाम ईमेल करें जहाँ आप काम करते हैं।">To ask about opportunities in your area, email us your business name, contact number and the cities or districts you cover.</p>
+              <a class="plain" href="mailto:info@dashakpharma.com?subject=Distribution%20enquiry" data-hi="वितरण के बारे में पूछें">Send a distribution enquiry</a>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section data-cam="4" id="contact">
+      <div class="wrap" data-rv>
+        <h2 data-hi="संपर्क करें">Get in touch</h2>
+        <div class="reach">
+          <a href="tel:+917007272078"><span data-hi="फ़ोन">Phone</span>+91 70072 72078</a>
+          <a href="mailto:info@dashakpharma.com"><span data-hi="ईमेल">Email</span>info@dashakpharma.com</a>
+          <a href="https://wa.me/917007272078" target="_blank" rel="noopener noreferrer"><span data-hi="व्हाट्सऐप">WhatsApp</span><b data-hi="बातचीत शुरू करें">Start a chat</b></a>
+          <div class="office"><span data-hi="चंडीगढ़ कार्यालय">Chandigarh office</span>
+          <address data-hi="कार्यालय नं. 3, रायपुर कलां, चंडीगढ़ 160102, भारत">Office No. 3, Raipur Kalan, Chandigarh 160102, India</address></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a href="#top" class="brand"><img src="assets/logo.webp" width="226" height="60" alt="Dashak Pharmaceuticals"></a><small>© <span id="year"></span> Dashak Pharmaceuticals</small><a href="#top" data-hi="ऊपर जाएँ">Back to top</a></footer>
+  <dialog aria-labelledby="product-title">
+    <form method="dialog"><button aria-label="Close" autofocus><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button></form>
+    <div class="inspection"><img alt=""></div>
+    <div class="info">
+      <h2 id="product-title"></h2>
+      <p></p>
+      <div class="actions"><button class="magnify"></button><a class="plain" data-hi="विवरण माँगें">Request details</a></div>
+    </div>
+  </dialog>
+</body>
+</html>
